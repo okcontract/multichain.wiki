@@ -1,4 +1,3 @@
 Welcome to the multichain wiki!
 
-
-# Changelog
+[Changelog](https://github.com/okcontract/multichain/wiki/Changelog)
